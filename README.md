@@ -38,6 +38,8 @@ Other Tuya LIDAR vacuums may work when their firmware exposes compatible data po
 
 ### Via HACS (recommended)
 
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Edsol&repository=tuya_lidar_vacuum&category=integration)
+
 1. Open HACS → Integrations → Menu (three dots) → Custom repositories
 2. Add: `https://github.com/edsol/hacs-tuya-lidar-vacuum`
 3. Category: Integration
@@ -46,7 +48,7 @@ Other Tuya LIDAR vacuums may work when their firmware exposes compatible data po
 
 ### Manual
 
-1. Copy the folder `custom_components/tuya_lidar_vacuum/` to `<config>/custom_components/`
+1. Copy the folder `custom_components/tuya_lidar_vacuum/` inside your Home Assistant configuration directory.
 2. Restart Home Assistant
 
 ### Python dependencies
