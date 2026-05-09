@@ -25,6 +25,7 @@ from homeassistant.const import (
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from homeassistant.util import slugify
 
 from .const import (
     DOMAIN,
@@ -194,6 +195,7 @@ class CurrentRoomSensor(CoordinatorEntity, SensorEntity):
     def __init__(self, coordinator: TuyaVacuumCoordinator, entry: ConfigEntry) -> None:
         super().__init__(coordinator)
         self._attr_unique_id = f"{DOMAIN}_{coordinator._device_id}_current_room"
+        self._attr_suggested_object_id = f"{slugify(entry.title)}_current_room"
 
     @property
     def device_info(self) -> dict:
@@ -226,7 +228,7 @@ class TuyaVacuumSensor(CoordinatorEntity, SensorEntity):
         super().__init__(coordinator)
         self.entity_description = description
         self._attr_unique_id = f"{DOMAIN}_{coordinator._device_id}_{description.key}"
-        self._attr_translation_key = description.key
+        self._attr_suggested_object_id = f"{slugify(entry.title)}_{description.key}"
 
     @property
     def device_info(self) -> dict:
@@ -241,4 +243,3 @@ class TuyaVacuumSensor(CoordinatorEntity, SensorEntity):
         if desc.value_fn:
             return desc.value_fn(raw)
         return raw
-

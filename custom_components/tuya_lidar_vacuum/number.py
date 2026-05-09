@@ -18,6 +18,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from homeassistant.util import slugify
 
 from .const import DOMAIN
 from .coordinator import TuyaVacuumCoordinator
@@ -80,7 +81,7 @@ class TuyaVacuumNumber(CoordinatorEntity, NumberEntity):
         super().__init__(coordinator)
         self.entity_description = description
         self._attr_unique_id = f"{DOMAIN}_{coordinator._device_id}_{description.key}"
-        self._attr_translation_key = description.key
+        self._attr_suggested_object_id = f"{slugify(entry.title)}_{description.key}"
 
     @property
     def device_info(self) -> dict:

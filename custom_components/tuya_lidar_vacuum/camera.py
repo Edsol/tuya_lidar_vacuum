@@ -15,6 +15,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from homeassistant.util import slugify
 
 from .const import DOMAIN
 from .coordinator import TuyaVacuumCoordinator
@@ -48,6 +49,7 @@ class TuyaVacuumMapCamera(CoordinatorEntity, Camera):
         Camera.__init__(self)
         self._entry = entry
         self._attr_unique_id = f"{DOMAIN}_{coordinator._device_id}_map"
+        self._attr_suggested_object_id = f"{slugify(entry.title)}_map"
         self._last_image: Optional[bytes] = None
 
     @property

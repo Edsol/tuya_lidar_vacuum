@@ -18,6 +18,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from homeassistant.util import slugify
 
 from .const import (
     DOMAIN,
@@ -64,6 +65,7 @@ class TuyaLidarVacuum(CoordinatorEntity, StateVacuumEntity):
         super().__init__(coordinator)
         self._entry = entry
         self._attr_unique_id = f"{DOMAIN}_{coordinator._device_id}_vacuum"
+        self._attr_suggested_object_id = slugify(entry.title)
         self._attr_fan_speed_list = list(FAN_SPEED_MAP.keys())
 
     # ── Device info ────────────────────────────────────────────────────────────
