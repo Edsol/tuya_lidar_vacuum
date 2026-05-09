@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-zip:
+    name: Build release zip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create component zip
+        run: |
+          cd "${{ github.workspace }}/custom_components/tuya_lidar_vacuum"
+          zip -r "${{ github.workspace }}/tuya_lidar_vacuum.zip" .
+
+      - name: Upload zip to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: tuya_lidar_vacuum.zip
+
+      - name: Upload workflow artifact
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tuya_lidar_vacuum
+          path: tuya_lidar_vacuum.zip
