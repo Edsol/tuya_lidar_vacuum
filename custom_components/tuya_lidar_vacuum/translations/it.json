@@ -1,0 +1,158 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tuya LIDAR Vacuum — Credenziali cloud",
+        "description": "Inserisci le credenziali della tua piattaforma Tuya IoT.\nCrea un progetto su {tuya_platform_url} se non ne hai ancora uno.",
+        "data": {
+          "access_id": "Access ID (Client ID)",
+          "access_secret": "Access Secret (Client Secret)",
+          "cloud_region": "Regione cloud"
+        }
+      },
+      "device": {
+        "title": "Seleziona il tuo aspirapolvere",
+        "description": "Inserisci il Device ID del tuo aspirapolvere.\n{hint}",
+        "data": {
+          "device_id": "Device ID",
+          "name": "Nome descrittivo"
+        }
+      },
+      "local": {
+        "title": "Connessione locale (opzionale)",
+        "description": "Configura il polling LAN per una risposta più rapida.\n{hint}",
+        "data": {
+          "host": "Indirizzo IP (lascia vuoto per solo cloud)",
+          "local_key": "Chiave locale",
+          "protocol_version": "Versione protocollo"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile connettersi al cloud Tuya. Verifica le credenziali e la regione.",
+      "invalid_auth": "Access ID o Secret non validi.",
+      "already_configured": "Questo dispositivo è già configurato."
+    },
+    "abort": {
+      "already_configured": "Questo dispositivo è già configurato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Aggiorna impostazioni",
+        "data": {
+          "access_secret": "Access Secret",
+          "host": "Indirizzo IP",
+          "local_key": "Chiave locale",
+          "protocol_version": "Versione protocollo"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": { "name": "Batteria" },
+      "status": { "name": "Stato" },
+      "clean_time": { "name": "Tempo pulizia corrente" },
+      "clean_area": { "name": "Area pulizia corrente" },
+      "total_clean_time": { "name": "Tempo pulizia totale" },
+      "total_clean_area": { "name": "Area pulizia totale" },
+      "total_clean_count": { "name": "Numero pulizie totali" },
+      "edge_brush_life": { "name": "Vita spazzola laterale" },
+      "roll_brush_life": { "name": "Vita spazzola principale" },
+      "filter_life": { "name": "Vita filtro" },
+      "rag_life": { "name": "Vita mocio" },
+      "fault": { "name": "Guasto" },
+      "remaining_charge_time": { "name": "Tempo ricarica rimanente" }
+    },
+    "select": {
+      "mode": {
+        "name": "Modalità pulizia",
+        "state": {
+          "Smart": "Automatica",
+          "Zone": "Zona",
+          "Spot": "Localizzata",
+          "Select Room": "Seleziona stanza"
+        }
+      },
+      "suction": {
+        "name": "Livello aspirazione",
+        "state": {
+          "Quiet": "Silenziosa",
+          "Normal": "Normale",
+          "Strong": "Forte",
+          "Max": "Massima"
+        }
+      },
+      "cistern": {
+        "name": "Livello acqua",
+        "state": {
+          "Off": "Spento",
+          "Low": "Basso",
+          "Medium": "Medio",
+          "High": "Alto"
+        }
+      },
+      "work_mode": {
+        "name": "Modalità lavoro",
+        "state": {
+          "Sweep & Mop": "Aspira e lava",
+          "Sweep only": "Solo aspirazione",
+          "Mop only": "Solo lavaggio"
+        }
+      }
+    },
+    "switch": {
+      "do_not_disturb": { "name": "Non disturbare" },
+      "dust_collection": { "name": "Svuotamento automatico" },
+      "break_clean": { "name": "Riprendi pulizia interrotta" },
+      "auto_boost": { "name": "Boost tappeti" },
+      "child_lock": { "name": "Blocco bambini" },
+      "y_mop": { "name": "Lavaggio a Y" },
+      "vibration": { "name": "Vibrazione mocio" },
+      "customize_mode": { "name": "Modalità personalizzata" }
+    },
+    "button": {
+      "seek": { "name": "Localizza robot" },
+      "reset_edge_brush": { "name": "Reset spazzola laterale" },
+      "reset_roll_brush": { "name": "Reset spazzola principale" },
+      "reset_filter": { "name": "Reset filtro" },
+      "reset_rag": { "name": "Reset mocio" }
+    },
+    "number": {
+      "volume": { "name": "Volume" },
+      "sweep_count": { "name": "Passate pulizia" }
+    }
+  },
+  "services": {
+    "clean_room": {
+      "name": "Pulisci stanza",
+      "description": "Avvia la pulizia di una o più stanze specifiche.",
+      "fields": {
+        "entity_id": {
+          "name": "Aspirapolvere",
+          "description": "L'entità aspirapolvere da controllare."
+        },
+        "room_id": {
+          "name": "ID stanza/e",
+          "description": "ID stanza (base 0) o lista di ID. Usa l'attributo rooms_data dell'entità per trovare gli ID corretti."
+        },
+        "clean_times": {
+          "name": "Passate",
+          "description": "Numero di volte in cui pulire ogni stanza (1-5)."
+        }
+      }
+    },
+    "refresh_map": {
+      "name": "Aggiorna mappa",
+      "description": "Forza il download e il rendering immediato della mappa.",
+      "fields": {
+        "entity_id": {
+          "name": "Aspirapolvere",
+          "description": "L'entità aspirapolvere di cui aggiornare la mappa."
+        }
+      }
+    }
+  }
+}

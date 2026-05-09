@@ -1,0 +1,36 @@
+clean_room:
+  name: Clean Room
+  description: >
+    Start cleaning one or more specific rooms by their ID.
+    Room IDs are available in the `rooms_data` attribute of the vacuum entity.
+  target:
+    entity:
+      integration: tuya_lidar_vacuum
+      domain: vacuum
+  fields:
+    room_id:
+      name: Room ID(s)
+      description: >
+        Room ID (integer, 0-based) or list of IDs to clean.
+        Use the rooms_data attribute of the vacuum entity to find IDs.
+      required: true
+      example: 0
+      selector:
+        object:
+    clean_times:
+      name: Cleaning Passes
+      description: Number of times to clean each room.
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 5
+          mode: box
+
+refresh_map:
+  name: Refresh Map
+  description: Force an immediate map download and re-render.
+  target:
+    entity:
+      integration: tuya_lidar_vacuum
+      domain: vacuum

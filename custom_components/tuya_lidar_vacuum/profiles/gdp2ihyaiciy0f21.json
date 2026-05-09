@@ -1,0 +1,18 @@
+{
+  "product_id": "gdp2ihyaiciy0f21",
+  "display_name": "Philips XU7100 / Dustin 7100",
+  "map_format": "tuya_lidar_v1",
+  "tested_firmware": ["4.6.49.40.22R"],
+  "notes": "Tuya OEM LIDAR vacuum sold as Philips XU7100 and Dustin 7100. Binary command_trans protocol confirmed working for room selection. Map format uses LZ4-compressed raster with room_id in bits[7:2].",
+  "status": {
+    "cleaning": ["cleaning", "smart", "auto", "zone_clean", "part_clean", "select_room", "mapping", "mop_clean"],
+    "docked": ["charging", "charge_done", "sleep", "standby", "docked"],
+    "returning": ["goto_charge", "collecting_dust", "returning"]
+  },
+  "selects": {
+    "suction": {"gentle": "Quiet", "normal": "Normal", "strong": "Strong", "max": "Max"},
+    "mode": {"smart": "Smart", "zone": "Zone", "part": "Spot", "select_room": "Select Room"},
+    "cistern": {"off": "Off", "low": "Low", "middle": "Medium", "high": "High"},
+    "work_mode": {"both_work": "Sweep & Mop", "only_sweep": "Sweep only", "only_mop": "Mop only"}
+  }
+}

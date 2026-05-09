@@ -1,0 +1,158 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tuya LIDAR Vacuum — Cloud credentials",
+        "description": "Enter your Tuya IoT Platform credentials.\nCreate a project at {tuya_platform_url} if you don't have one yet.",
+        "data": {
+          "access_id": "Access ID (Client ID)",
+          "access_secret": "Access Secret (Client Secret)",
+          "cloud_region": "Cloud Region"
+        }
+      },
+      "device": {
+        "title": "Select your vacuum",
+        "description": "Enter the Device ID of your vacuum.\n{hint}",
+        "data": {
+          "device_id": "Device ID",
+          "name": "Friendly Name"
+        }
+      },
+      "local": {
+        "title": "Local connection (optional)",
+        "description": "Configure LAN polling for faster response.\n{hint}",
+        "data": {
+          "host": "IP Address (leave blank for cloud-only)",
+          "local_key": "Local Key",
+          "protocol_version": "Protocol Version"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Tuya Cloud. Check your credentials and region.",
+      "invalid_auth": "Invalid Access ID or Secret.",
+      "already_configured": "This device is already configured."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update settings",
+        "data": {
+          "access_secret": "Access Secret",
+          "host": "IP Address",
+          "local_key": "Local Key",
+          "protocol_version": "Protocol Version"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": { "name": "Battery" },
+      "status": { "name": "Status" },
+      "clean_time": { "name": "Current Clean Time" },
+      "clean_area": { "name": "Current Clean Area" },
+      "total_clean_time": { "name": "Total Clean Time" },
+      "total_clean_area": { "name": "Total Clean Area" },
+      "total_clean_count": { "name": "Total Clean Count" },
+      "edge_brush_life": { "name": "Side Brush Life" },
+      "roll_brush_life": { "name": "Main Brush Life" },
+      "filter_life": { "name": "Filter Life" },
+      "rag_life": { "name": "Mop Life" },
+      "fault": { "name": "Fault" },
+      "remaining_charge_time": { "name": "Remaining Charge Time" }
+    },
+    "select": {
+      "mode": {
+        "name": "Cleaning Mode",
+        "state": {
+          "Smart": "Smart",
+          "Zone": "Zone",
+          "Spot": "Spot",
+          "Select Room": "Select Room"
+        }
+      },
+      "suction": {
+        "name": "Suction Level",
+        "state": {
+          "Quiet": "Quiet",
+          "Normal": "Normal",
+          "Strong": "Strong",
+          "Max": "Max"
+        }
+      },
+      "cistern": {
+        "name": "Water Level",
+        "state": {
+          "Off": "Off",
+          "Low": "Low",
+          "Medium": "Medium",
+          "High": "High"
+        }
+      },
+      "work_mode": {
+        "name": "Work Mode",
+        "state": {
+          "Sweep & Mop": "Sweep & Mop",
+          "Sweep only": "Sweep only",
+          "Mop only": "Mop only"
+        }
+      }
+    },
+    "switch": {
+      "do_not_disturb": { "name": "Do Not Disturb" },
+      "dust_collection": { "name": "Auto Empty Dock" },
+      "break_clean": { "name": "Resume Interrupted Clean" },
+      "auto_boost": { "name": "Carpet Boost" },
+      "child_lock": { "name": "Child Lock" },
+      "y_mop": { "name": "Y-Pattern Mopping" },
+      "vibration": { "name": "Mop Vibration" },
+      "customize_mode": { "name": "Custom Mode" }
+    },
+    "button": {
+      "seek": { "name": "Locate Robot" },
+      "reset_edge_brush": { "name": "Reset Side Brush" },
+      "reset_roll_brush": { "name": "Reset Main Brush" },
+      "reset_filter": { "name": "Reset Filter" },
+      "reset_rag": { "name": "Reset Mop" }
+    },
+    "number": {
+      "volume": { "name": "Volume" },
+      "sweep_count": { "name": "Sweep Passes" }
+    }
+  },
+  "services": {
+    "clean_room": {
+      "name": "Clean Room",
+      "description": "Start cleaning one or more specific rooms.",
+      "fields": {
+        "entity_id": {
+          "name": "Vacuum",
+          "description": "The vacuum entity to control."
+        },
+        "room_id": {
+          "name": "Room ID(s)",
+          "description": "Room ID (0-based) or list of IDs. Use the rooms_data attribute of the vacuum entity to find the correct IDs."
+        },
+        "clean_times": {
+          "name": "Cleaning Passes",
+          "description": "Number of times to clean each room (1-5)."
+        }
+      }
+    },
+    "refresh_map": {
+      "name": "Refresh Map",
+      "description": "Force an immediate map download and re-render.",
+      "fields": {
+        "entity_id": {
+          "name": "Vacuum",
+          "description": "The vacuum entity whose map should be refreshed."
+        }
+      }
+    }
+  }
+}

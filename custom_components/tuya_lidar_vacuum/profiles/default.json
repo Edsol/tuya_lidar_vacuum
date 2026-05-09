@@ -1,0 +1,16 @@
+{
+  "product_id": "default",
+  "display_name": "Generic Tuya Vacuum",
+  "map_format": "unknown",
+  "status": {
+    "cleaning": ["cleaning", "smart", "auto", "zone_clean", "part_clean", "select_room", "mapping", "mop_clean"],
+    "docked": ["charging", "charge_done", "sleep", "standby", "docked"],
+    "returning": ["goto_charge", "collecting_dust", "returning"]
+  },
+  "selects": {
+    "suction": {"gentle": "Quiet", "normal": "Normal", "strong": "Strong", "max": "Max"},
+    "mode": {"smart": "Smart", "zone": "Zone", "part": "Spot", "select_room": "Select Room"},
+    "cistern": {"off": "Off", "low": "Low", "middle": "Medium", "high": "High"},
+    "work_mode": {"both_work": "Sweep & Mop", "only_sweep": "Sweep only", "only_mop": "Mop only"}
+  }
+}
