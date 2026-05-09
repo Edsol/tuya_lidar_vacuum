@@ -1,5 +1,9 @@
 # Tuya LIDAR Vacuum — Home Assistant Integration
 
+<p align="center">
+  <img src="images/logo.png" alt="Tuya LIDAR Vacuum" width="360">
+</p>
+
 Home Assistant integration for Tuya LIDAR robot vacuums (category `sd`).
 
 The integration uses a generic `tuya_lidar_vacuum` domain because support is based on Tuya data points and product profiles, not on a single brand. Philips Dustin 7100 / XU7100 is the validated reference device.
