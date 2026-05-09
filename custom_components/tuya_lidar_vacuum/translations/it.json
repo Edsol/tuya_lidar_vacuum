@@ -52,77 +52,110 @@
   },
   "entity": {
     "sensor": {
-      "battery": { "name": "Batteria" },
-      "status": { "name": "Stato" },
-      "clean_time": { "name": "Tempo pulizia corrente" },
-      "clean_area": { "name": "Area pulizia corrente" },
-      "total_clean_time": { "name": "Tempo pulizia totale" },
-      "total_clean_area": { "name": "Area pulizia totale" },
-      "total_clean_count": { "name": "Numero pulizie totali" },
-      "edge_brush_life": { "name": "Vita spazzola laterale" },
-      "roll_brush_life": { "name": "Vita spazzola principale" },
-      "filter_life": { "name": "Vita filtro" },
-      "rag_life": { "name": "Vita mocio" },
-      "fault": { "name": "Guasto" },
-      "remaining_charge_time": { "name": "Tempo ricarica rimanente" }
+      "battery": {
+        "name": "Batteria"
+      },
+      "status": {
+        "name": "Stato"
+      },
+      "clean_time": {
+        "name": "Tempo pulizia corrente"
+      },
+      "clean_area": {
+        "name": "Area pulizia corrente"
+      },
+      "total_clean_time": {
+        "name": "Tempo pulizia totale"
+      },
+      "total_clean_area": {
+        "name": "Area pulizia totale"
+      },
+      "total_clean_count": {
+        "name": "Numero pulizie totali"
+      },
+      "edge_brush_life": {
+        "name": "Vita spazzola laterale"
+      },
+      "roll_brush_life": {
+        "name": "Vita spazzola principale"
+      },
+      "filter_life": {
+        "name": "Vita filtro"
+      },
+      "rag_life": {
+        "name": "Vita mocio"
+      },
+      "fault": {
+        "name": "Guasto"
+      },
+      "remaining_charge_time": {
+        "name": "Tempo ricarica rimanente"
+      }
     },
     "select": {
       "mode": {
-        "name": "Modalità pulizia",
-        "state": {
-          "Smart": "Automatica",
-          "Zone": "Zona",
-          "Spot": "Localizzata",
-          "Select Room": "Seleziona stanza"
-        }
+        "name": "Modalità pulizia"
       },
       "suction": {
-        "name": "Livello aspirazione",
-        "state": {
-          "Quiet": "Silenziosa",
-          "Normal": "Normale",
-          "Strong": "Forte",
-          "Max": "Massima"
-        }
+        "name": "Livello aspirazione"
       },
       "cistern": {
-        "name": "Livello acqua",
-        "state": {
-          "Off": "Spento",
-          "Low": "Basso",
-          "Medium": "Medio",
-          "High": "Alto"
-        }
+        "name": "Livello acqua"
       },
       "work_mode": {
-        "name": "Modalità lavoro",
-        "state": {
-          "Sweep & Mop": "Aspira e lava",
-          "Sweep only": "Solo aspirazione",
-          "Mop only": "Solo lavaggio"
-        }
+        "name": "Modalità lavoro"
       }
     },
     "switch": {
-      "do_not_disturb": { "name": "Non disturbare" },
-      "dust_collection": { "name": "Svuotamento automatico" },
-      "break_clean": { "name": "Riprendi pulizia interrotta" },
-      "auto_boost": { "name": "Boost tappeti" },
-      "child_lock": { "name": "Blocco bambini" },
-      "y_mop": { "name": "Lavaggio a Y" },
-      "vibration": { "name": "Vibrazione mocio" },
-      "customize_mode": { "name": "Modalità personalizzata" }
+      "do_not_disturb": {
+        "name": "Non disturbare"
+      },
+      "dust_collection": {
+        "name": "Svuotamento automatico"
+      },
+      "break_clean": {
+        "name": "Riprendi pulizia interrotta"
+      },
+      "auto_boost": {
+        "name": "Boost tappeti"
+      },
+      "child_lock": {
+        "name": "Blocco bambini"
+      },
+      "y_mop": {
+        "name": "Lavaggio a Y"
+      },
+      "vibration": {
+        "name": "Vibrazione mocio"
+      },
+      "customize_mode": {
+        "name": "Modalità personalizzata"
+      }
     },
     "button": {
-      "seek": { "name": "Localizza robot" },
-      "reset_edge_brush": { "name": "Reset spazzola laterale" },
-      "reset_roll_brush": { "name": "Reset spazzola principale" },
-      "reset_filter": { "name": "Reset filtro" },
-      "reset_rag": { "name": "Reset mocio" }
+      "seek": {
+        "name": "Localizza robot"
+      },
+      "reset_edge_brush": {
+        "name": "Reset spazzola laterale"
+      },
+      "reset_roll_brush": {
+        "name": "Reset spazzola principale"
+      },
+      "reset_filter": {
+        "name": "Reset filtro"
+      },
+      "reset_rag": {
+        "name": "Reset mocio"
+      }
     },
     "number": {
-      "volume": { "name": "Volume" },
-      "sweep_count": { "name": "Passate pulizia" }
+      "volume": {
+        "name": "Volume"
+      },
+      "sweep_count": {
+        "name": "Passate pulizia"
+      }
     }
   },
   "services": {

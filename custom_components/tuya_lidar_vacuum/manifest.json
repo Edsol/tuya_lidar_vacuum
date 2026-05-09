@@ -1,22 +1,22 @@
 {
   "domain": "tuya_lidar_vacuum",
   "name": "Tuya LIDAR Vacuum",
-  "version": "0.1.0",
-  "documentation": "https://github.com/edsol/hacs-tuya-lidar-vacuum",
-  "issue_tracker": "https://github.com/edsol/hacs-tuya-lidar-vacuum/issues",
-  "dependencies": [],
+  "after_dependencies": [
+    "localtuya"
+  ],
   "codeowners": [
     "@edsol"
   ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/edsol/hacs-tuya-lidar-vacuum",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/edsol/hacs-tuya-lidar-vacuum/issues",
   "requirements": [
     "tinytuya>=1.13.0",
     "tuya-vacuum>=0.1.0",
     "pillow>=9.0.0",
     "numpy>=1.21.0"
   ],
-  "iot_class": "local_polling",
-  "config_flow": true,
-  "after_dependencies": [
-    "localtuya"
-  ]
+  "version": "0.1.0"
 }

@@ -52,77 +52,110 @@
   },
   "entity": {
     "sensor": {
-      "battery": { "name": "Battery" },
-      "status": { "name": "Status" },
-      "clean_time": { "name": "Current Clean Time" },
-      "clean_area": { "name": "Current Clean Area" },
-      "total_clean_time": { "name": "Total Clean Time" },
-      "total_clean_area": { "name": "Total Clean Area" },
-      "total_clean_count": { "name": "Total Clean Count" },
-      "edge_brush_life": { "name": "Side Brush Life" },
-      "roll_brush_life": { "name": "Main Brush Life" },
-      "filter_life": { "name": "Filter Life" },
-      "rag_life": { "name": "Mop Life" },
-      "fault": { "name": "Fault" },
-      "remaining_charge_time": { "name": "Remaining Charge Time" }
+      "battery": {
+        "name": "Battery"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "clean_time": {
+        "name": "Current Clean Time"
+      },
+      "clean_area": {
+        "name": "Current Clean Area"
+      },
+      "total_clean_time": {
+        "name": "Total Clean Time"
+      },
+      "total_clean_area": {
+        "name": "Total Clean Area"
+      },
+      "total_clean_count": {
+        "name": "Total Clean Count"
+      },
+      "edge_brush_life": {
+        "name": "Side Brush Life"
+      },
+      "roll_brush_life": {
+        "name": "Main Brush Life"
+      },
+      "filter_life": {
+        "name": "Filter Life"
+      },
+      "rag_life": {
+        "name": "Mop Life"
+      },
+      "fault": {
+        "name": "Fault"
+      },
+      "remaining_charge_time": {
+        "name": "Remaining Charge Time"
+      }
     },
     "select": {
       "mode": {
-        "name": "Cleaning Mode",
-        "state": {
-          "Smart": "Smart",
-          "Zone": "Zone",
-          "Spot": "Spot",
-          "Select Room": "Select Room"
-        }
+        "name": "Cleaning Mode"
       },
       "suction": {
-        "name": "Suction Level",
-        "state": {
-          "Quiet": "Quiet",
-          "Normal": "Normal",
-          "Strong": "Strong",
-          "Max": "Max"
-        }
+        "name": "Suction Level"
       },
       "cistern": {
-        "name": "Water Level",
-        "state": {
-          "Off": "Off",
-          "Low": "Low",
-          "Medium": "Medium",
-          "High": "High"
-        }
+        "name": "Water Level"
       },
       "work_mode": {
-        "name": "Work Mode",
-        "state": {
-          "Sweep & Mop": "Sweep & Mop",
-          "Sweep only": "Sweep only",
-          "Mop only": "Mop only"
-        }
+        "name": "Work Mode"
       }
     },
     "switch": {
-      "do_not_disturb": { "name": "Do Not Disturb" },
-      "dust_collection": { "name": "Auto Empty Dock" },
-      "break_clean": { "name": "Resume Interrupted Clean" },
-      "auto_boost": { "name": "Carpet Boost" },
-      "child_lock": { "name": "Child Lock" },
-      "y_mop": { "name": "Y-Pattern Mopping" },
-      "vibration": { "name": "Mop Vibration" },
-      "customize_mode": { "name": "Custom Mode" }
+      "do_not_disturb": {
+        "name": "Do Not Disturb"
+      },
+      "dust_collection": {
+        "name": "Auto Empty Dock"
+      },
+      "break_clean": {
+        "name": "Resume Interrupted Clean"
+      },
+      "auto_boost": {
+        "name": "Carpet Boost"
+      },
+      "child_lock": {
+        "name": "Child Lock"
+      },
+      "y_mop": {
+        "name": "Y-Pattern Mopping"
+      },
+      "vibration": {
+        "name": "Mop Vibration"
+      },
+      "customize_mode": {
+        "name": "Custom Mode"
+      }
     },
     "button": {
-      "seek": { "name": "Locate Robot" },
-      "reset_edge_brush": { "name": "Reset Side Brush" },
-      "reset_roll_brush": { "name": "Reset Main Brush" },
-      "reset_filter": { "name": "Reset Filter" },
-      "reset_rag": { "name": "Reset Mop" }
+      "seek": {
+        "name": "Locate Robot"
+      },
+      "reset_edge_brush": {
+        "name": "Reset Side Brush"
+      },
+      "reset_roll_brush": {
+        "name": "Reset Main Brush"
+      },
+      "reset_filter": {
+        "name": "Reset Filter"
+      },
+      "reset_rag": {
+        "name": "Reset Mop"
+      }
     },
     "number": {
-      "volume": { "name": "Volume" },
-      "sweep_count": { "name": "Sweep Passes" }
+      "volume": {
+        "name": "Volume"
+      },
+      "sweep_count": {
+        "name": "Sweep Passes"
+      }
     }
   },
   "services": {
